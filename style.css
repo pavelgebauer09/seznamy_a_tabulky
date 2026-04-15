@@ -1,0 +1,73 @@
+:root{
+    --table-border: #6e6e6e;
+    --table-caption-bg: #333;
+    --table-caption-text: #ffffff;
+    --table-text: #111;
+    --thead-bg: #ddd;
+    --tfoot-bg: #ddd;
+}
+
+
+table{
+    width: 1200px;
+    border-collapse: collapse;
+    color: var(--table-text);
+
+}
+
+
+th, td{
+    border: 1px solid var(--table-border);
+    padding: 8px;
+}
+h1{
+    text-align: center;
+    font-size: 40px;
+}
+.popis{
+     margin-left: 50px;
+}
+
+caption{
+    background: var(--table-caption-bg);
+    color: var(--table-caption-text);
+    padding: 10px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.nadpis{
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+.stred{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+thead{
+    background-color: var(--thead-bg);
+}
+.prvni{
+    text-align: left;
+}
+.zapati{
+    text-align: left;
+    color: black;
+}
+.tridy{
+    text-align: right;
+    color:red
+}
+
+td{
+    text-align: right;
+}
+
+tfoot{
+    background-color: var(--tfoot-bg);
+    font-weight: bold;
+}
+
